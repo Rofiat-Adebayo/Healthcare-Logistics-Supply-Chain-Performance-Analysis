@@ -1,8 +1,6 @@
 # Healthcare-Logistics-Supply-Chain-Performance-Analysis
 From medicine shortages to ₦433M in pharmaceutical wastage: uncovering the story hidden in four years of healthcare supply chain data.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f4f2550f-ea88-4f14-8462-86cdbaf8b36a" />
-
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1491ba4d-cb57-42b1-b9e2-6ab9e7cb2bbc" />
 
@@ -62,17 +60,17 @@ Explore the interactive Power BI report to examine healthcare supply chain perfo
 
 ## Executive Summary
 
-What started as an unfamiliar healthcare challenge quickly became a question of **how data could help hospitals make better supply chain decisions**.
+A healthcare supply chain can hold billions of naira in medicine inventory and still struggle to get the right medicines to the right hospitals at the right time. That was the story that emerged from four years of healthcare logistics data.
 
-Working with four years of healthcare logistics data, my team and I explored the journey of medicines across hospitals—from supplier deliveries and procurement to inventory levels and eventual dispensing or expiry. As we connected the data, a bigger story began to emerge: **medicine availability, supplier reliability, and pharmaceutical wastage were closely connected challenges that decision-makers needed to see in one place.**
+The analysis revealed **₦8.22B in total inventory value**, yet medicine availability remained a concern across hospitals. At the same time, **₦433M was tied to pharmaceutical wastage**, with an overall **4% expiry rate**. The problem was not evenly distributed: approximately **₦292.27M of the wastage cost came from ambient-stored medicines**, showing where further investigation could have the greatest financial relevance.
 
-Our analysis uncovered some important signals. **₦433M was tied to pharmaceutical wastage**, **31% of supplier deliveries were late**, and the inventory analysis revealed significant replenishment pressure across hospitals.
+The supply chain challenge extended beyond inventory. Across **2,000 recorded deliveries, 31% arrived late**, while 69% met or beat their expected delivery date. This showed that medicine availability was not only about how much stock existed, but also about how effectively inventory, replenishment, and supplier performance were being managed.
 
-We transformed these findings into an interactive **Power BI solution** that allows decision-makers to move beyond simply asking *“What happened?”* to more useful questions:
+These connected challenges shaped the Power BI solution. Instead of looking at inventory, hospitals, suppliers, procurement, and wastage in isolation, the dashboard brings them together to show **where shortages are emerging, where wastage is concentrated, how suppliers are performing, and what requires attention first**.
 
-**Where is attention needed most? What should we prioritize? And what action should we take next?**
+The story behind the data ultimately became clear:
 
-Ultimately, the project showed how Business Intelligence can turn complex healthcare logistics data into a clearer story for better procurement, inventory, supplier, and wastage decisions.
+**Having inventory is not enough. The real challenge is having the right medicine, in the right place, at the right time—without losing valuable stock to expiry.**
 
 
 ## Project Background
@@ -158,6 +156,7 @@ Relational star schema developed by our team to support healthcare supply chain 
 
 <img width="677" height="397" alt="image" src="https://github.com/user-attachments/assets/98bfe461-3b21-4262-a4c1-b9bb362726c9" />
 
+
 The model connects transactional fact tables with descriptive dimension tables, enabling efficient filtering, improved report performance, and reusable DAX calculations. It also supports time intelligence, cross-functional analysis, and consistent reporting across inventory management, procurement, supplier performance, and pharmaceutical wastage.
 
 
@@ -211,17 +210,21 @@ Our team developed reusable DAX measures to transform the healthcare logistics d
 
 ## Dashboard Development
 
-Our team translated the modeled healthcare logistics data and DAX measures into interactive Power BI dashboards designed to support different areas of healthcare supply chain management.
+With the data cleaned, modeled, and supported by DAX measures, the next step was turning the analysis into something decision-makers could actually use.
 
-The solution consists of five key dashboard areas:
+Our team developed an interactive **Power BI solution** with five connected dashboard pages, each designed to answer a different part of the healthcare supply chain story:
 
-| **Dashboard** | **Focus** |
-|---|---|
-| **Executive Overview** | Provides a high-level view of inventory value, stock levels, medicine wastage, shortages, and overall supply chain performance. |
-| **Hospital Profile** | Provides insights into hospital capacity, workforce, patient volume, and medicine availability. |
-| **Supplier Performance** | Evaluates supplier delivery reliability, delays, early deliveries, and on-time performance. |
-| **Inventory** | Monitors stock levels, reorder requirements, medicine categories, and inventory trends. |
-| **Wastage Analysis** | Analyzes expired medicines, wastage costs, storage types, and supplier delivery performance. |
+- **Executive Overview** – Brings the most important supply chain indicators together, including inventory value, medicine availability, shortages, and pharmaceutical wastage.
+
+- **Hospital Profile** – Provides context around hospital capacity, patient volume, clinical workforce, and medicine availability.
+
+- **Supplier Performance** – Tracks delivery reliability, highlighting late, early, and on-time deliveries to help assess supplier performance.
+
+- **Inventory Analysis** – Focuses on stock levels, medicine shortages, reorder requirements, and inventory movement over time.
+
+- **Wastage Analysis** – Shows where pharmaceutical wastage is concentrated by examining expired medicines, wastage costs, medicine categories, and storage types.
+
+Together, these pages allow users to move from a **high-level view of supply chain performance to the specific hospitals, medicines, suppliers, and inventory issues that require attention.**
 
 
 ## Dashboard Design Approach
