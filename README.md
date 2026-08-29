@@ -1,5 +1,78 @@
-<img width="587" height="329" alt="image" src="https://github.com/user-attachments/assets/cc921c95-6296-4f21-a0fe-082edaa292e7" /><img width="587" height="329" alt="image" src="https://github.com/user-attachments/assets/7782b335-e4fd-403a-bb9a-5dbc37d80606" /># Healthcare-Logistics-Supply-Chain-Performance-Analysis
-**How my team and I transformed four years of healthcare logistics data into actionable insights—and what the experience taught me about Business Intelligence.
+# Healthcare-Logistics-Supply-Chain-Performance-Analysis
+From medicine shortages to ₦433M in pharmaceutical wastage: uncovering the story hidden in four years of healthcare supply chain data.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f4f2550f-ea88-4f14-8462-86cdbaf8b36a" />
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1491ba4d-cb57-42b1-b9e2-6ab9e7cb2bbc" />
+
+<p>
+  <img src="https://img.shields.io/badge/POWER%20BI-444444?style=flat-square&logo=powerbi&logoColor=white">
+  <img src="https://img.shields.io/badge/DASHBOARD-666666?style=flat-square">
+  <img src="https://img.shields.io/badge/DAX-555555?style=flat-square">
+  <img src="https://img.shields.io/badge/BUSINESS%20INTELLIGENCE-777777?style=flat-square">
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/POWER%20QUERY-444444?style=flat-square">
+  <img src="https://img.shields.io/badge/DATA%20CLEANING-666666?style=flat-square">
+  <img src="https://img.shields.io/badge/DATA%20MODELING-555555?style=flat-square">
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/DATA%20ANALYTICS-444444?style=flat-square">
+  <img src="https://img.shields.io/badge/HEALTHCARE%20ANALYTICS-666666?style=flat-square">
+</p>
+
+
+## Table of Contents
+
+- [Interactive Dashboard](#interactive-dashboard)
+- [Executive Summary](#executive-summary)
+- [Project Background](#project-background)
+- [Business Problem](#business-problem)
+- [Business Questions](#business-questions)
+- [Dataset Overview & Understanding](#dataset-overview--understanding)
+- [Data Cleaning](#data-cleaning)
+- [Relational Star Schema Data Model](#relational-star-schema-data-model)
+- [Data Model Summary](#data-model-summary)
+- [DAX Measures & Business Logic](#dax-measures--business-logic)
+- [Dashboard Development](#dashboard-development)
+- [Dashboard Design Approach](#dashboard-design-approach)
+- [Dashboard Walkthrough](#dashboard-walkthrough)
+  - [Executive Overview](#executive-overview)
+  - [Supplier Performance](#supplier-performance)
+  - [Hospital Profile](#hospital-profile)
+  - [Inventory Analysis](#inventory-analysis)
+  - [Wastage Analysis](#wastage-analysis)
+- [Key Insights](#key-insights)
+- [Business Recommendations](#business-recommendations)
+- [Business Impact & Value](#business-impact--value)
+- [Tools & Technologies](#tools--technologies)
+- [My Contribution & Team Collaboration](#my-contribution--team-collaboration)
+- [Key Learning & Reflection](#key-learning--reflection)
+
+
+
+## Interactive Dashboard
+
+Explore the interactive Power BI report to examine healthcare supply chain performance across inventory, procurement, supplier performance, and pharmaceutical wastage.
+
+👉 **[View Live Interactive Dashboard](https://app.fabric.microsoft.com/view?r=eyJrIjoiZmQ1YjMzYjQtM2JkMi00OWY5LWFjZWYtM2VkYWY3ZTNiNTFkIiwidCI6IjM3ZDc1MjFhLTUwNzktNDhhZi05MTMxLTRhYzJjYjZmMWUzYSIsImMiOjF9)**
+
+## Executive Summary
+
+What started as an unfamiliar healthcare challenge quickly became a question of **how data could help hospitals make better supply chain decisions**.
+
+Working with four years of healthcare logistics data, my team and I explored the journey of medicines across hospitals—from supplier deliveries and procurement to inventory levels and eventual dispensing or expiry. As we connected the data, a bigger story began to emerge: **medicine availability, supplier reliability, and pharmaceutical wastage were closely connected challenges that decision-makers needed to see in one place.**
+
+Our analysis uncovered some important signals. **₦433M was tied to pharmaceutical wastage**, **31% of supplier deliveries were late**, and the inventory analysis revealed significant replenishment pressure across hospitals.
+
+We transformed these findings into an interactive **Power BI solution** that allows decision-makers to move beyond simply asking *“What happened?”* to more useful questions:
+
+**Where is attention needed most? What should we prioritize? And what action should we take next?**
+
+Ultimately, the project showed how Business Intelligence can turn complex healthcare logistics data into a clearer story for better procurement, inventory, supplier, and wastage decisions.
 
 
 ## Project Background
@@ -13,19 +86,6 @@ The bootcamp brought together aspiring AI and data professionals to solve real-w
 
 🔗 AI NOW Program:
 (https://www.youtube.com/live/PjOYGieFip0?si=Rg_kiK64bWCkVFUQ)
-
-
-## Introduction
-
-Healthcare logistics is more than moving medicines from suppliers to hospitals. It is about ensuring the right medicines are available at the right place, at the right time, and in the right quantity. Every delayed delivery, expired medicine, or stock shortage can disrupt hospital operations, increase costs, and ultimately affect patient care.
-
-Behind every inventory transaction lies a business decision. Hospital administrators need to know which medicines require immediate replenishment, which suppliers consistently deliver on time, where inventory losses are occurring, and which facilities are most vulnerable to stock shortages. Without reliable data and actionable insights, making these decisions becomes difficult.
-
-This case study presents a Healthcare Logistics & Supply Chain Performance Analysis solution developed during the AI NOW Physical Bootcamp Hackathon at The Incubator Hub. Working as part of a multidisciplinary team, we built an end-to-end Business Intelligence solution using Power BI. The project challenged us to transform four years of healthcare logistics data into meaningful insights that support inventory management, supplier performance monitoring, procurement planning, and pharmaceutical wastage reduction.
-
-Rather than building dashboards for reporting alone, our objective was to create an interactive decision-support solution that enables healthcare stakeholders to monitor operations, identify supply chain risks, and make informed, data-driven decisions.
-
-This document walks through the complete analytical journey—from understanding the business problem and preparing the data to designing the data model, developing DAX measures, building interactive dashboards, uncovering key insights, and providing actionable business recommendations.
 
 
 ## Business Problem
@@ -43,22 +103,6 @@ As a result, decision-makers struggle to answer critical business questions, suc
 - Where should procurement teams prioritize their efforts?
 
 To address these challenges, the objective of this project was to develop an interactive Power BI solution that consolidates healthcare logistics data into a single decision-support platform. The dashboard enables healthcare administrators to monitor inventory levels, evaluate supplier performance, reduce pharmaceutical wastage, and support evidence-based procurement decisions.
-
-
-
-## Project Objectives
-
-The primary objective of this project was to develop an interactive Business Intelligence solution that enables healthcare administrators to monitor supply chain performance and make data-driven decisions.
-
-Specifically, the dashboard was designed to:
-
-- Monitor medicine shortages across hospitals.
-- Track supplier delivery performance.
-- Identify medicines requiring immediate replenishment.
-- Measure pharmaceutical wastage caused by expired stock.
-- Improve inventory visibility.
-- Support procurement planning through data-driven insights.
-
 
 
 ## Business Questions
@@ -208,8 +252,8 @@ The inventory trend shows that quantities received generally remained above quan
 
 The Supplier Performance dashboard evaluates delivery reliability across 2,000 recorded deliveries. **69% of deliveries were on time, while 31% experienced delays**, with an average delay of 2 days. Although 46% of deliveries arrived early, the delay rate highlights an opportunity to improve supplier reliability and delivery planning.
 
-<img width="587" height="329" alt="image" src="https://github.com/user-attachments/assets/837cd6ed-fb15-4e4b-8e8c-5edf7d844150" />
 
+<img width="588" height="330" alt="image" src="https://github.com/user-attachments/assets/82ce7e2e-7c52-4abc-8525-f64f4a4c22fe" />
 
 
 ### Hospital Profile
@@ -245,6 +289,102 @@ At category level, **Vitamins recorded the highest quantity of expired medicines
 <img width="590" height="330" alt="image" src="https://github.com/user-attachments/assets/e33b77ea-61f8-4d46-bb24-6006dc22595d" />
 
 
+## Key Insights
+
+The analysis revealed several important patterns across inventory availability, pharmaceutical wastage, and supplier performance that require management attention.
+
+### 1. Medicine Availability Remains a Major Concern
+
+A high proportion of hospitals had medicines below their reorder levels, indicating widespread replenishment pressure and the need for closer inventory monitoring.
+
+### 2. Pharmaceutical Expiry Has a Significant Financial Impact
+
+Expired medicines accounted for approximately **₦433M in wastage**, highlighting the financial impact of medicine expiry and the importance of stronger inventory and expiry management.
+
+### 3. Wastage Is Concentrated in Specific Areas
+
+Ambient-stored medicines accounted for approximately **₦292.27M of total wastage cost**, while **Vitamins recorded the highest expired quantity at 26K units**. This highlights specific areas that require further investigation.
+
+### 4. Supplier Reliability Presents an Opportunity for Improvement
+
+While **69% of deliveries met or beat their expected delivery date**, **31% were delivered late**, with an average delay of **2 days**. This indicates an opportunity to strengthen supplier performance monitoring and delivery planning.
+
+### 5. Medicine Shortages Are Not Evenly Distributed
+
+**Vitamin Suspension 120mg recorded the highest shortage**, helping procurement teams identify where replenishment attention may be required most urgently.
+
+
+## Business Recommendations
+
+The analysis shows that the challenge is not simply having enough inventory. The bigger opportunity is ensuring that the right medicines are available at the right hospitals, while reducing expiry losses and improving supplier reliability.
+
+### 1. Prioritize Replenishment Where the Risk Is Highest
+
+With a high proportion of hospitals having medicines below reorder level, procurement teams should not treat every replenishment request equally. Hospitals and medicines with the most critical shortages should be identified first, with **Vitamin Suspension 120mg** receiving particular attention based on the analysis.
+
+### 2. Investigate the Drivers of Pharmaceutical Wastage
+
+The **₦433M in expired medicine value** represents a significant financial loss. Since approximately **₦292.27M of wastage was associated with ambient-stored medicines**, management should investigate whether the losses are being driven by overstocking, demand forecasting, storage practices, or slow-moving inventory before deciding on corrective actions.
+
+### 3. Strengthen Expiry Monitoring for High-Risk Medicines
+
+With **Vitamins recording the highest expired quantity**, inventory teams should closely monitor medicines with higher expiry exposure. Earlier identification of approaching expiry dates could support stock redistribution, improved purchasing decisions, and better inventory rotation before medicines become unusable.
+
+### 4. Focus Supplier Management on Late Deliveries
+
+Although **69% of deliveries met or beat their expected delivery date, 31% were late**. Procurement teams should use supplier performance data to identify suppliers with recurring delays, understand the reasons behind those delays, and consider delivery reliability alongside cost when making future procurement decisions.
+
+### 5. Use the Dashboard as an Early-Warning Tool
+
+Rather than waiting for shortages or wastage to become visible operational problems, decision-makers can use the dashboard to regularly monitor **reorder levels, stock shortages, expiry exposure, and supplier delays**. This allows potential risks to be identified earlier and supports more proactive procurement and inventory decisions.
+
+## Business Impact & Value
+
+The value of this solution goes beyond visualizing healthcare logistics data. It brings inventory, supplier, hospital, and wastage information together in one place, giving decision-makers a clearer view of where attention is needed.
+
+By using the dashboard, healthcare administrators and procurement teams can:
+
+- **Identify shortage risks earlier** by monitoring medicines and hospitals approaching or falling below reorder levels.
+- **Prioritize procurement decisions** by focusing replenishment efforts on medicines and facilities with the greatest need.
+- **Reduce avoidable wastage** by identifying where medicine expiry and its financial impact are concentrated.
+- **Monitor supplier reliability** and identify recurring delivery delays that could affect medicine availability.
+- **Move from reactive to proactive decision-making** by using alerts, trends, and performance indicators to identify potential issues before they become more serious.
+
+Ultimately, the solution turns fragmented healthcare logistics data into actionable intelligence, helping decision-makers answer three important questions:
+
+**Where is the problem? → What needs attention first? → What action should we take?**
+
+
+## Tools & Technologies
+
+- **Power BI** – Dashboard development, data visualization, interactive reporting, and insight communication.
+- **Power Query** – Data cleaning, transformation, and preparation.
+- **DAX** – KPI development, analytical measures, and business logic.
+- **PowerPoint** – Report layout design, dashboard backgrounds, and visual structure.
+- **Data Modeling** – Star schema design and relationships between fact and dimension tables.
+- **GitHub** – Project documentation and portfolio presentation.
+
+
+## My Contribution & Team Collaboration
+
+This was a collaborative team project from start to finish. We worked together to understand the healthcare supply chain challenge, explore the data, define the key business questions, and decide on the insights that would be most valuable to decision-makers.
+
+Once we had agreed on the direction of the solution, we divided responsibilities based on our individual strengths while continuing to share ideas, review progress, and make decisions together.
+
+My contribution focused mainly on **Power BI report development and dashboard design**. I worked on translating our analysis into clear and interactive reports, structuring the visual storytelling, and ensuring that the insights were presented in a way that was easy for the audience to understand and act on.
+
+The experience showed me that strong BI solutions are not built by tools alone. They come from **collaborative thinking, combining different strengths, and keeping the business problem at the centre of the analysis.**
+
+
+## Key Learning & Reflection
+
+I wasn't expecting to work on a healthcare project. When my team randomly picked our hackathon challenge, I had been hoping for something closer to **business, SaaS, or fintech**—an industry I felt more familiar with.
+
+But that became one of the most valuable parts of the experience. I learned that Business Intelligence is not about already knowing the industry; it is about asking the right questions, understanding the data, and connecting the analysis back to real business problems.
+
+Working with healthcare supply chain data pushed me to think beyond simply building dashboards. I had to understand what medicine shortages, supplier delays, reorder levels, and pharmaceutical wastage actually meant for the people making decisions.
+
+By the end of the hackathon, the challenge I wasn't initially expecting became one of the projects I learned the most from. It strengthened my confidence that, even when the industry is unfamiliar, I can learn the business context, work collaboratively, and use data to turn a complex problem into a clear story for decision-makers.
 
 
 
