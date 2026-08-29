@@ -1,4 +1,4 @@
-# Healthcare-Logistics-Supply-Chain-Performance-Analysis
+<img width="587" height="329" alt="image" src="https://github.com/user-attachments/assets/cc921c95-6296-4f21-a0fe-082edaa292e7" /><img width="587" height="329" alt="image" src="https://github.com/user-attachments/assets/7782b335-e4fd-403a-bb9a-5dbc37d80606" /># Healthcare-Logistics-Supply-Chain-Performance-Analysis
 **How my team and I transformed four years of healthcare logistics data into actionable insights—and what the experience taught me about Business Intelligence.
 
 
@@ -180,21 +180,18 @@ The solution consists of five key dashboard areas:
 | **Wastage Analysis** | Analyzes expired medicines, wastage costs, storage types, and supplier delivery performance. |
 
 
-### Dashboard Design Approach
+## Dashboard Design Approach
 
 The dashboards were designed with a focus on clarity, usability, and decision-making. We used consistent navigation, KPI cards, interactive filters, trend analysis, and visual alerts to help users quickly identify supply chain risks and areas requiring attention.
 
 The dashboards allow users to explore the data by factors such as **time, hospital, medicine, supplier, and location**, enabling more detailed analysis beyond the headline KPIs.
 
 
+## Dashboard Walkthrough
 
 ### Executive Overview
 
 The Executive Overview provides a high-level view of the healthcare supply chain, bringing together inventory, wastage, stock availability, and operational indicators in one place.
-
-
-<img width="1260" height="720" alt="image" src="https://github.com/user-attachments/assets/18eb826a-53b7-41d5-893f-559b2cf1abbf" />
-
 
 A key finding is the **₦8.22bn total inventory value**, alongside **₦433m in expired medicine value** and a **4% expiry rate**, highlighting the scale of inventory being managed and the financial impact associated with medicine expiry.
 
@@ -203,14 +200,15 @@ The dashboard also highlights **73 low-stock alerts**, while **13 hospitals are 
 The inventory trend shows that quantities received generally remained above quantities dispensed across the period, with fluctuations over time. This provides visibility into inventory inflows relative to medicine utilization.
 
 
+<img width="1260" height="720" alt="image" src="https://github.com/user-attachments/assets/18eb826a-53b7-41d5-893f-559b2cf1abbf" />
+
+
 
 ### Supplier Performance
 
 The Supplier Performance dashboard evaluates delivery reliability across 2,000 recorded deliveries. **69% of deliveries were on time, while 31% experienced delays**, with an average delay of 2 days. Although 46% of deliveries arrived early, the delay rate highlights an opportunity to improve supplier reliability and delivery planning.
 
-The supplier performance ranking enables procurement teams to compare suppliers, while the storage-type analysis shows that ambient products accounted for the largest quantity delivered at **1.8M units**.
-
-<img width="1345" height="749" alt="image" src="https://github.com/user-attachments/assets/e7313432-c393-4be9-9bfa-846c21ecd705" />
+<img width="587" height="329" alt="image" src="https://github.com/user-attachments/assets/837cd6ed-fb15-4e4b-8e8c-5edf7d844150" />
 
 
 
@@ -223,4 +221,30 @@ The hospitals collectively support approximately **13M annual patients** with a 
 The workforce analysis provides additional context by showing the distribution of doctors and pharmacists across hospitals, helping decision-makers understand hospital capacity alongside medicine availability.
 
 <img width="1303" height="735" alt="image" src="https://github.com/user-attachments/assets/4eb65ed0-8a3e-4aa0-8951-b15f19be996b" />
+
+
+### Inventory Analysis
+
+Medicine availability emerged as one of the biggest concerns in the analysis. **94.4% of hospitals have medicines below their reorder level**, showing that stock replenishment is a widespread issue rather than one affecting only a few facilities.
+
+The analysis also identified **Vitamin Suspension 120mg as the medicine with the highest shortage**, helping highlight where procurement attention may be required most urgently.
+
+Beyond identifying shortages, the dashboard tracks monthly stock movements, medicine categories, and medicines requiring reorder, allowing users to move from a high-level shortage signal to the specific medicines and hospitals that require attention.
+
+<img width="587" height="329" alt="image" src="https://github.com/user-attachments/assets/beaf3d8c-e3ac-4250-b0de-32b453f27da5" />
+
+
+### Wastage Analysis
+
+Medicine expiry created a significant financial impact, with **₦433M lost to pharmaceutical wastage** and an overall **4% expiry rate**.
+
+The analysis shows that wastage was not evenly distributed. **Ambient-stored medicines accounted for approximately ₦292.27M of the wastage cost**, substantially higher than refrigerated (**₦77.28M**) and frozen medicines (**₦63.55M**).
+
+At category level, **Vitamins recorded the highest quantity of expired medicines at 26K units**, followed by Antibiotics at 24K units. These findings help identify where wastage is concentrated and where inventory planning, storage practices, and expiry management may require greater attention.
+
+<img width="590" height="330" alt="image" src="https://github.com/user-attachments/assets/e33b77ea-61f8-4d46-bb24-6006dc22595d" />
+
+
+
+
 
