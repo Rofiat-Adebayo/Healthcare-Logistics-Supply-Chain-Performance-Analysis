@@ -70,7 +70,7 @@ These connected challenges shaped the Power BI solution. Instead of looking at i
 
 The story behind the data ultimately became clear:
 
-**Having inventory is not enough. The real challenge is having the right medicine, in the right place, at the right time—without losing valuable stock to expiry.**
+**Having inventory is not enough. The real challenge is having the right medicine, in the right place, at the right time, without losing valuable stock to expiry.**
 
 
 ## Project Background
@@ -88,36 +88,30 @@ The bootcamp brought together aspiring AI and data professionals to solve real-w
 
 ## Business Problem
 
-Healthcare supply chains play a critical role in ensuring that essential medicines are available when and where they are needed. However, public hospitals across Nigeria continue to face operational challenges such as medicine shortages, delayed supplier deliveries, and pharmaceutical wastage caused by expired stock. These issues disrupt patient care, increase operational costs, and reduce the overall efficiency of healthcare delivery.
+For hospitals, medicine availability is not simply an inventory issue. A delayed supplier delivery can contribute to stock pressure, poor replenishment decisions can leave essential medicines unavailable, while excess or slow-moving stock can eventually expire and become a financial loss.
 
-One of the biggest challenges is that healthcare data is often fragmented. Inventory records, supplier information, procurement data, and medicine consumption records are stored across different systems, making it difficult for healthcare administrators to gain a complete view of supply chain performance. Without a centralized reporting solution, identifying stock shortages, monitoring supplier reliability, and planning procurement becomes a reactive process rather than a proactive one.
+Across healthcare supply chains, these challenges become even harder to manage when inventory, supplier, hospital, and medicine data are viewed separately. Decision-makers may know that a shortage or delivery delay has occurred, but without a connected view of the supply chain, it becomes difficult to understand **where the greatest risks are, what is driving them, and what should be prioritized first**.
 
-As a result, decision-makers struggle to answer critical business questions, such as:
+The challenge, therefore, was to bring these different parts of the healthcare supply chain together and create a clearer view of **medicine availability, supplier reliability, replenishment needs, and pharmaceutical wastage**.
 
-- Which hospitals are most at risk of medicine shortages?
-- Which medicines require immediate replenishment?
-- Which suppliers consistently deliver late?
-- How much inventory is lost due to expired medicines?
-- Where should procurement teams prioritize their efforts?
-
-To address these challenges, the objective of this project was to develop an interactive Power BI solution that consolidates healthcare logistics data into a single decision-support platform. The dashboard enables healthcare administrators to monitor inventory levels, evaluate supplier performance, reduce pharmaceutical wastage, and support evidence-based procurement decisions.
+The goal was not simply to report what had happened, but to provide decision-makers with the visibility needed to identify problems earlier and make more informed procurement and inventory decisions.
 
 
 ## Business Questions
 
-Throughout the project, our analysis focused on answering the following questions:
+With the problem defined, our analysis focused on six questions that would help turn the healthcare logistics data into actionable insights:
 
-- Which hospitals experience the highest medicine shortages?
-- Which suppliers consistently deliver late?
-- Which medicines expire most frequently?
-- How much inventory is lost through wastage?
-- Which products require immediate replenishment?
-- Which hospitals should procurement teams prioritize?
+1. **Medicine Availability:** Which hospitals are experiencing the greatest medicine shortages?
+2. **Replenishment:** Which medicines require the most urgent replenishment?
+3. **Supplier Reliability:** Which suppliers are most frequently associated with late deliveries?
+4. **Pharmaceutical Wastage:** Which medicines expire most frequently, and where is wastage concentrated?
+5. **Financial Impact:** How much inventory value is being lost through medicine expiry?
+6. **Procurement Priority:** Which hospitals and medicines should procurement teams prioritize?
 
 
 ## Dataset Overview & Understanding
 
-The project uses four years of healthcare logistics data covering hospitals, medicines, suppliers, inventory transactions, and medicine deliveries. Together, these datasets represent the end-to-end healthcare supply chain—from medicine procurement and supplier deliveries to inventory management and hospital operations.
+The project uses four years of healthcare logistics data covering hospitals, medicines, suppliers, inventory transactions, and medicine deliveries. Together, these datasets represent the end-to-end healthcare supply chain, from medicine procurement and supplier deliveries to inventory management and hospital operations.
 
 Before building the solution, our team explored how these datasets relate to one another and how each contributes to the healthcare supply chain. This understanding helped us identify the key business processes, define meaningful KPIs, and design dashboards that answer critical operational questions.
 
@@ -283,7 +277,7 @@ Beyond identifying shortages, the dashboard tracks monthly stock movements, medi
 
 ### Wastage Analysis
 
-Medicine expiry created a significant financial impact, with **₦433M lost to pharmaceutical wastage** and an overall **4% expiry rate**.
+Medicine expiry created a significant financial impact, with *₦433M in pharmaceutical wastage costs** and an overall **4% expiry rate**.
 
 The analysis shows that wastage was not evenly distributed. **Ambient-stored medicines accounted for approximately ₦292.27M of the wastage cost**, substantially higher than refrigerated (**₦77.28M**) and frozen medicines (**₦63.55M**).
 
@@ -381,7 +375,7 @@ The experience showed me that strong BI solutions are not built by tools alone. 
 
 ## Key Learning & Reflection
 
-I wasn't expecting to work on a healthcare project. When my team randomly picked our hackathon challenge, I had been hoping for something closer to **business, SaaS, or fintech**—an industry I felt more familiar with.
+I wasn't expecting to work on a healthcare project. When my team randomly picked our hackathon challenge, I had been hoping for something closer to **business, SaaS, or fintech**, an industry I felt more familiar with.
 
 But that became one of the most valuable parts of the experience. I learned that Business Intelligence is not about already knowing the industry; it is about asking the right questions, understanding the data, and connecting the analysis back to real business problems.
 
