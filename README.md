@@ -2,7 +2,20 @@
 From medicine shortages to ₦433M in pharmaceutical wastage: uncovering the story hidden in four years of healthcare supply chain data.
 
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1491ba4d-cb57-42b1-b9e2-6ab9e7cb2bbc" />
+<table>
+  <tr>
+    <td width="33.33%">
+      <img src="PASTE-HOME-PAGE-URL-HERE" width="100%" alt="SmartMed Home Page">
+    </td>
+    <td width="33.33%">
+      <img src="PASTE-EXECUTIVE-OVERVIEW-URL-HERE" width="100%" alt="Executive Overview">
+    </td>
+    <td width="33.33%">
+      <img src="PASTE-SUPPLIERS-PERFORMANCE-URL-HERE" width="100%" alt="Suppliers Performance">
+    </td>
+  </tr>
+</table>
+
 
 <p>
   <img src="https://img.shields.io/badge/POWER%20BI-444444?style=flat-square&logo=powerbi&logoColor=white">
