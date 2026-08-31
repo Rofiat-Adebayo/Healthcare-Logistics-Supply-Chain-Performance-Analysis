@@ -1,6 +1,9 @@
 # Healthcare-Logistics-Supply-Chain-Performance-Analysis
 From medicine shortages to ₦433M in pharmaceutical wastage: uncovering the story hidden in four years of healthcare supply chain data.
 
+<img width="512" height="266" alt="image" src="https://github.com/user-attachments/assets/94b9c0c7-6318-4898-a94a-922ded12b99a" />
+
+
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f52ca716-9c7d-4a55-a508-974109118aa1" />
 
 
